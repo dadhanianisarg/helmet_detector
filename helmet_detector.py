@@ -4,13 +4,13 @@ import cvzone
 from ultralytics import YOLO
 
 # Load YOLO model with custom weights
-yolo_model = YOLO("Weights/best.pt")
+yolo_model = YOLO("best.pt")
 
 # Define class names
 class_labels = ['With Helmet', 'Without Helmet']
 
 # Load the image
-image_path = "Media/122.jpeg"
+image_path = "Media/india_1.jpg"
 img = cv2.imread(image_path)
 
 # Perform object detection

@@ -1,7 +1,23 @@
+# Virtual environment
 .venv/
+venv/
+
+# Python cache
 __pycache__/
 *.pyc
+
+# Training outputs
 runs/
-*.pt
+
+# Ignore large model weights (optional)
 Weights/
+
+# Environment variables
 .env
+
+# Media files
+Media/
+*.mp4
+
+# Keep best model (IMPORTANT)
+!best.pt

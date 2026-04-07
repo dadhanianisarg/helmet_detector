@@ -8,7 +8,7 @@ video_path = "Media/125.mp4"
 cap = cv2.VideoCapture(video_path)
 
 # Load YOLO model with custom weights
-model = YOLO("Weights/best.pt")
+model = YOLO("best.pt")
 
 # Define class names
 classNames = ['With Helmet', 'Without Helmet']
